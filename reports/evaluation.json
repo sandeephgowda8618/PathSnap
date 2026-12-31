@@ -1,0 +1,293 @@
+{
+  "partition": "10 test trips",
+  "points": 19160,
+  "pooled": {
+    "top1_nearest": 0.8335594989561587,
+    "top1_model": 0.9399269311064719,
+    "top1": 0.9606993736951983,
+    "miss_rate": 0.0016701461377870467,
+    "continuity_model": 0.9901819652408838,
+    "continuity": 0.9994777024860411
+  },
+  "trip_mean": {
+    "top1_nearest": 0.8355754771474653,
+    "top1_model": 0.94219169484547,
+    "top1": 0.9610936593898357,
+    "route_f1_model": 0.975586099563756,
+    "route_precision": 0.9878882789799555,
+    "route_recall": 0.9967244488883784,
+    "route_f1": 0.9922331170256588
+  },
+  "fixed_by_decoder": 544,
+  "broken_by_decoder": 146,
+  "breaks": 1,
+  "ms_per_1000_points": 49.91544885177453,
+  "models": {
+    "tuned": {
+      "accuracy": 0.988326339936563,
+      "precision": 0.949739111915664,
+      "recall": 0.9325595984943539,
+      "f1": 0.9410709575309945,
+      "macro_f1": 0.9672962202280064,
+      "log_loss": 0.03176275848535457,
+      "confusion": [
+        [
+          171299,
+          944
+        ],
+        [
+          1290,
+          17838
+        ]
+      ],
+      "point_nll": 0.17386595781979625,
+      "ms_per_1000_points": 9.664798593260386,
+      "top1": 0.9399269311064719
+    },
+    "untuned": {
+      "accuracy": 0.9870826823290886,
+      "precision": 0.9451095670764297,
+      "recall": 0.9244562944374739,
+      "f1": 0.9346688514192082,
+      "macro_f1": 0.9637508198366656,
+      "log_loss": 0.03665343157651412,
+      "confusion": [
+        [
+          171216,
+          1027
+        ],
+        [
+          1445,
+          17683
+        ]
+      ],
+      "point_nll": 0.2053156815224545,
+      "ms_per_1000_points": 3.06394190631033,
+      "top1": 0.934446764091858
+    }
+  },
+  "reliability": [
+    {
+      "confidence": 0.2286989486032773,
+      "accuracy": 0.5203252032520326,
+      "points": 123
+    },
+    {
+      "confidence": 0.35286275852838433,
+      "accuracy": 0.5523809523809524,
+      "points": 105
+    },
+    {
+      "confidence": 0.4529585525773773,
+      "accuracy": 0.7228260869565217,
+      "points": 184
+    },
+    {
+      "confidence": 0.5534214942531189,
+      "accuracy": 0.7158671586715867,
+      "points": 271
+    },
+    {
+      "confidence": 0.6524268600634938,
+      "accuracy": 0.7876288659793814,
+      "points": 485
+    },
+    {
+      "confidence": 0.7555611876561726,
+      "accuracy": 0.8941176470588236,
+      "points": 765
+    },
+    {
+      "confidence": 0.8553125385159424,
+      "accuracy": 0.9448871181938912,
+      "points": 1506
+    },
+    {
+      "confidence": 0.9894743347228611,
+      "accuracy": 0.9839704853380828,
+      "points": 15721
+    }
+  ],
+  "trips": [
+    {
+      "trip": "00000000",
+      "points": 2503,
+      "miss_rate": 0.0007990411506192396,
+      "top1_nearest": 0.9272872552936476,
+      "top1_model": 0.9616460247702757,
+      "top1": 0.9744306831801838,
+      "fixed_by_decoder": 44,
+      "broken_by_decoder": 12,
+      "continuity_model": 0.9884092725819345,
+      "continuity": 1.0,
+      "breaks": 0,
+      "route_f1_model": 0.9912967512052102,
+      "route_precision": 0.9952096341575375,
+      "route_recall": 0.9981532135832519,
+      "route_f1": 0.9966792504929172,
+      "ms_total": 67.42
+    },
+    {
+      "trip": "00000007",
+      "points": 1354,
+      "miss_rate": 0.0,
+      "top1_nearest": 0.9135893648449039,
+      "top1_model": 0.9793205317577548,
+      "top1": 0.9985228951255539,
+      "fixed_by_decoder": 26,
+      "broken_by_decoder": 0,
+      "continuity_model": 1.0,
+      "continuity": 1.0,
+      "breaks": 0,
+      "route_f1_model": 0.9891722652220581,
+      "route_precision": 1.0,
+      "route_recall": 0.9930371112904496,
+      "route_f1": 0.9965063928463219,
+      "ms_total": 25.48
+    },
+    {
+      "trip": "00000009",
+      "points": 1049,
+      "miss_rate": 0.0,
+      "top1_nearest": 0.8045757864632984,
+      "top1_model": 0.894184938036225,
+      "top1": 0.9132507149666349,
+      "fixed_by_decoder": 29,
+      "broken_by_decoder": 9,
+      "continuity_model": 0.9885496183206107,
+      "continuity": 0.9990458015267175,
+      "breaks": 0,
+      "route_f1_model": 0.9402776963389553,
+      "route_precision": 0.9590475675806953,
+      "route_recall": 0.9922908343557658,
+      "route_f1": 0.9753860325580814,
+      "ms_total": 80.5
+    },
+    {
+      "trip": "00000040",
+      "points": 2995,
+      "miss_rate": 0.0,
+      "top1_nearest": 0.9165275459098498,
+      "top1_model": 0.9676126878130217,
+      "top1": 0.986644407345576,
+      "fixed_by_decoder": 71,
+      "broken_by_decoder": 14,
+      "continuity_model": 0.996993987975952,
+      "continuity": 1.0,
+      "breaks": 0,
+      "route_f1_model": 0.9909722780908307,
+      "route_precision": 0.9991546306482865,
+      "route_recall": 1.0,
+      "route_f1": 0.9995771365862584,
+      "ms_total": 85.73
+    },
+    {
+      "trip": "00000052",
+      "points": 262,
+      "miss_rate": 0.0,
+      "top1_nearest": 0.8549618320610687,
+      "top1_model": 0.9847328244274809,
+      "top1": 0.9961832061068703,
+      "fixed_by_decoder": 3,
+      "broken_by_decoder": 0,
+      "continuity_model": 0.9923371647509579,
+      "continuity": 1.0,
+      "breaks": 0,
+      "route_f1_model": 0.9800696468738984,
+      "route_precision": 1.0,
+      "route_recall": 0.9968683633506177,
+      "route_f1": 0.9984317260432092,
+      "ms_total": 16.67
+    },
+    {
+      "trip": "00000056",
+      "points": 3958,
+      "miss_rate": 0.0070742799393632705,
+      "top1_nearest": 0.8388074785245073,
+      "top1_model": 0.9378473976755938,
+      "top1": 0.9583122789287519,
+      "fixed_by_decoder": 124,
+      "broken_by_decoder": 43,
+      "continuity_model": 0.9802880970432145,
+      "continuity": 0.9989891331817033,
+      "breaks": 1,
+      "route_f1_model": 0.9541287472014568,
+      "route_precision": 0.9622663295014977,
+      "route_recall": 0.9990369060951965,
+      "route_f1": 0.9803069298178009,
+      "ms_total": 196.38
+    },
+    {
+      "trip": "00000065",
+      "points": 768,
+      "miss_rate": 0.0,
+      "top1_nearest": 0.80078125,
+      "top1_model": 0.921875,
+      "top1": 0.93359375,
+      "fixed_by_decoder": 15,
+      "broken_by_decoder": 6,
+      "continuity_model": 0.9921671018276762,
+      "continuity": 1.0,
+      "breaks": 0,
+      "route_f1_model": 0.9891510989337121,
+      "route_precision": 1.0,
+      "route_recall": 1.0,
+      "route_f1": 1.0,
+      "ms_total": 57.79
+    },
+    {
+      "trip": "00000076",
+      "points": 1486,
+      "miss_rate": 0.0013458950201884479,
+      "top1_nearest": 0.8129205921938089,
+      "top1_model": 0.9468371467025573,
+      "top1": 0.9838492597577388,
+      "fixed_by_decoder": 58,
+      "broken_by_decoder": 3,
+      "continuity_model": 0.9784511784511785,
+      "continuity": 0.9993265993265993,
+      "breaks": 0,
+      "route_f1_model": 0.9626995797920777,
+      "route_precision": 0.9822191676010054,
+      "route_recall": 1.0,
+      "route_f1": 0.9910298353029681,
+      "ms_total": 148.75
+    },
+    {
+      "trip": "00000077",
+      "points": 3911,
+      "miss_rate": 0.0,
+      "top1_nearest": 0.7105599590897469,
+      "top1_model": 0.9079519304525697,
+      "top1": 0.9347992840705702,
+      "fixed_by_decoder": 152,
+      "broken_by_decoder": 47,
+      "continuity_model": 1.0,
+      "continuity": 1.0,
+      "breaks": 0,
+      "route_f1_model": 0.9829989798586751,
+      "route_precision": 0.9945824167602247,
+      "route_recall": 1.0,
+      "route_f1": 0.9972838508981869,
+      "ms_total": 215.79
+    },
+    {
+      "trip": "00000091",
+      "points": 874,
+      "miss_rate": 0.0,
+      "top1_nearest": 0.7757437070938215,
+      "top1_model": 0.919908466819222,
+      "top1": 0.931350114416476,
+      "fixed_by_decoder": 22,
+      "broken_by_decoder": 12,
+      "continuity_model": 0.97709049255441,
+      "continuity": 0.995418098510882,
+      "breaks": 0,
+      "route_f1_model": 0.975093952120685,
+      "route_precision": 0.986403043550307,
+      "route_recall": 0.987858060208503,
+      "route_f1": 0.9871300157108426,
+      "ms_total": 61.87
+    }
+  ]
+}
