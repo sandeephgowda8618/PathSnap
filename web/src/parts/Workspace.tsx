@@ -203,7 +203,8 @@ export default function Workspace() {
     let pos = at >= n - 1 ? 0 : at
     let last = performance.now()
     let raf = requestAnimationFrame(function step(now) {
-      pos += ((now - last) / 30_000) * n
+      // A frame can carry a time from just before playback started.
+      pos += (Math.max(0, now - last) / 30_000) * n
       last = now
       const i = Math.min(n - 1, Math.floor(pos))
       setAt(i)
