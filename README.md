@@ -4,6 +4,10 @@ PathSnap matches noisy GPS trips to the roads they were driven on. One LightGBM 
 
 ![The PathSnap website](docs/site.png)
 
+Pick a test trip or upload your own, play it back, and compare the raw GPS points (orange) with the matched route (blue).
+
+![Matching a trip in Nizhny Novgorod: 98.4% of points on the right road](docs/match-a-trip.png)
+
 ## Results
 
 Ten test trips, 19,160 GPS points, in areas that do not overlap the 80 training trips. A point counts as correct only if it is on the right road **and** in the right direction. Points without a match count as wrong.
